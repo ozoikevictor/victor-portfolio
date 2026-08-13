@@ -4,10 +4,10 @@ import { FaAward, FaExternalLinkAlt } from "react-icons/fa";
 
 const certificates = [
   {
-    title: "Software Testing Practice",
-    issuer: "Academic and project-based QA work",
-    year: "2026",
-    link: "/certificates/software-testing.pdf",
+    title: "Software Testing Certificate",
+    issuer: "Testify Academy",
+    year: "2025",
+    link: "/certificates/software-testing-certificate.png",
   },
   {
     title: "React and Next.js Development",
@@ -55,7 +55,7 @@ export default function Certificates() {
                 </div>
 
                 <span className="rounded-full bg-white dark:bg-black border border-cyan-500/20 px-3 py-1 text-xs text-slate-500 dark:text-gray-400">
-                  {cert.year}
+                {cert.year}
                 </span>
               </div>
 
@@ -66,6 +66,14 @@ export default function Certificates() {
               <p className="text-slate-600 dark:text-gray-400 leading-7">
                 {cert.issuer}
               </p>
+
+              {cert.title === "Software Testing Certificate" && (
+                <p className="mt-3 text-sm text-slate-500 dark:text-gray-500 leading-6">
+                  Completed the Switch to Software Testing Program covering
+                  manual testing, API/web/mobile testing, test documentation,
+                  Selenium automation, and CI/CD basics.
+                </p>
+              )}
 
               <a
                 href={cert.link}
