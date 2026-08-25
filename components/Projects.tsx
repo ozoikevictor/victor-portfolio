@@ -27,14 +27,24 @@ export default function Projects() {
       demo: "https://github.com/ozoikevictor",
     },
     {
-      title: "Crisprun Project",
-      category: "Full Stack Web App",
+      title: "CRISPRUN",
+      category: "Ongoing Full Stack Web App",
       image: "/images/crisprun-cover-2.jpg",
       description:
-        "A modern web application concept designed for real product pages, account flows, data-driven features, and clean user interaction.",
+        "An ongoing software project focused on building, testing, and improving real product features over time.",
       tech: ["React", "Node.js", "MongoDB"],
       github: "https://github.com/ozoikevictor",
       demo: "https://github.com/ozoikevictor",
+    },
+    {
+      title: "VENDORAQ",
+      category: "Ongoing Buying & Selling Platform",
+      image: "/images/portfolio.jpg",
+      description:
+        "An ongoing buying-and-selling platform for listing, discovering, and trading products online through a simple e-commerce style experience.",
+      tech: ["Next.js", "React", "E-commerce", "Responsive UI"],
+      github: "https://github.com/ozoikevictor",
+      demo: "https://sellmate-ng.vercel.app/",
     },
   ];
 

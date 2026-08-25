@@ -6,10 +6,6 @@ import { FaUser, FaGraduationCap, FaUniversity, FaEnvelope } from "react-icons/f
 import { HiOutlineDownload } from "react-icons/hi";
 
 export default function About() {
-  const scrollTo = (id: string) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-  };
-
   const skills = ["React", "Next.js", "TypeScript", "Node.js", "Tailwind CSS", "MongoDB"];
 
   const info = [
@@ -110,9 +106,9 @@ export default function About() {
               Download CV
             </a>
 
-            <button onClick={() => scrollTo("contact")} className="border border-cyan-500/40 hover:bg-cyan-500/10 hover:border-cyan-400 transition-all duration-300 px-8 py-4 rounded-xl font-semibold">
+            <a href="/contact" className="border border-cyan-500/40 hover:bg-cyan-500/10 hover:border-cyan-400 transition-all duration-300 px-8 py-4 rounded-xl font-semibold">
               Hire Me
-            </button>
+            </a>
           </div>
         </motion.div>
       </div>

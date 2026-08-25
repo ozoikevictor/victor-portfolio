@@ -6,14 +6,6 @@ import AnimatedBackground from "@/components/AnimatedBackground";
 import { HiOutlineDownload } from "react-icons/hi";
 
 export default function Hero() {
-
-  const scrollTo = (id: string) => {
-    document.getElementById(id)?.scrollIntoView({
-      behavior: "smooth",
-    });
-  };
-
-
   return (
     <section
       id="home"
@@ -167,9 +159,12 @@ export default function Hero() {
 
 
 
-            <button
-              onClick={() => scrollTo("projects")}
+            <a
+              href="/projects"
               className="
+              inline-flex
+              items-center
+              justify-center
               rounded-xl
               bg-cyan-500
               px-8
@@ -184,7 +179,7 @@ export default function Hero() {
               "
             >
               View Projects
-            </button>
+            </a>
 
 
 

@@ -8,12 +8,12 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   const links = [
-    { name: "Home", href: "#home" },
-    { name: "About", href: "#about" },
-    { name: "Skills", href: "#skills" },
-    { name: "Projects", href: "#projects" },
-    { name: "Process", href: "#process" },
-    { name: "Contact", href: "#contact" },
+    { name: "Home", href: "/" },
+    { name: "About", href: "/about" },
+    { name: "Projects", href: "/projects" },
+    { name: "Services", href: "/services" },
+    { name: "Blog", href: "/blog" },
+    { name: "Contact", href: "/contact" },
   ];
 
   return (
@@ -45,7 +45,7 @@ export default function Navbar() {
 
         {/* Logo */}
         <a
-          href="#home"
+          href="/"
           className="text-2xl font-bold text-cyan-500"
         >
           Victor
@@ -92,7 +92,7 @@ export default function Navbar() {
 
           {/* Hire Button */}
           <a
-            href="#hire"
+            href="/contact"
             className="
             hidden
             md:flex
@@ -189,7 +189,7 @@ export default function Navbar() {
               <div className="flex justify-center pt-3">
 
                 <a
-                href="#hire"
+                href="/contact"
                 onClick={()=>setOpen(false)}
                 className="
                 bg-cyan-500
