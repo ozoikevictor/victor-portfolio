@@ -6,11 +6,11 @@ export default function HireCTA() {
   return (
     <section
       id="hire"
-      className="py-20 bg-cyan-500 text-black"
+      className="py-20 bg-slate-950 text-white border-y border-cyan-500/20"
     >
       <div className="max-w-6xl mx-auto px-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
         <div>
-          <p className="uppercase tracking-[5px] text-sm font-bold text-black/70">
+          <p className="uppercase tracking-[5px] text-sm font-bold text-cyan-300">
             Available for Projects
           </p>
 
@@ -18,7 +18,7 @@ export default function HireCTA() {
             Need a clean website or AI-powered feature?
           </h2>
 
-          <p className="mt-5 max-w-2xl text-black/75 leading-8">
+          <p className="mt-5 max-w-2xl text-gray-300 leading-8">
             I can help turn your idea into a responsive, professional web
             experience that is easy for visitors and clients to understand.
           </p>
@@ -27,7 +27,7 @@ export default function HireCTA() {
         <div className="flex flex-col sm:flex-row gap-4">
           <a
             href="/contact"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-black px-7 py-4 font-bold text-white hover:bg-gray-900 transition"
+            className="inline-flex items-center justify-center gap-2 rounded-xl bg-cyan-500 px-7 py-4 font-bold text-black hover:bg-cyan-400 transition"
           >
             <FaPaperPlane />
             Start a Project
@@ -35,7 +35,7 @@ export default function HireCTA() {
 
           <a
             href="mailto:ozoikevictor@gmail.com"
-            className="inline-flex items-center justify-center gap-2 rounded-xl border border-black/30 px-7 py-4 font-bold hover:bg-black hover:text-white transition"
+            className="inline-flex items-center justify-center gap-2 rounded-xl border border-cyan-500/40 px-7 py-4 font-bold text-cyan-200 hover:bg-cyan-500 hover:text-black transition"
           >
             <FaEnvelope />
             Email Victor

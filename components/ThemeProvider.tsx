@@ -11,8 +11,7 @@ export default function ThemeProvider({
 
   useEffect(() => {
     const savedTheme = window.localStorage.getItem("theme");
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const theme = savedTheme || (prefersDark ? "dark" : "light");
+    const theme = savedTheme || "dark";
 
     document.documentElement.classList.toggle("dark", theme === "dark");
     setReady(true);

@@ -24,7 +24,7 @@ export default function ThemeToggle() {
     <button
       onClick={toggleTheme}
       aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
-      className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-100 text-slate-800 border border-slate-200 transition hover:scale-110 dark:bg-gray-800 dark:text-yellow-400 dark:border-gray-700"
+      className="flex h-10 w-10 items-center justify-center rounded-full border border-cyan-500/20 bg-slate-900 text-cyan-300 transition hover:scale-110 hover:border-cyan-400 dark:bg-gray-800 dark:text-cyan-300 dark:border-cyan-500/20"
     >
       {theme === "dark" ? <FiSun size={20} /> : <FiMoon size={20} />}
     </button>
