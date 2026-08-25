@@ -7,12 +7,12 @@ const faqs = [
   {
     question: "What type of websites can Victor build?",
     answer:
-      "Victor can build portfolio websites, business websites, landing pages, dashboards, learning platforms, and AI-powered web features.",
+      "Victor can build portfolio websites, business websites, landing pages, dashboards, learning platforms, and practical web features.",
   },
   {
-    question: "Can Victor add AI chat to a website?",
+    question: "Can Victor improve an existing website?",
     answer:
-      "Yes. Victor can connect a website to AI APIs such as Gemini or OpenAI and create a helpful assistant for visitors.",
+      "Yes. Victor can improve page structure, design consistency, navigation, project presentation, responsiveness, and contact flows.",
   },
   {
     question: "Does Victor work with responsive design?",

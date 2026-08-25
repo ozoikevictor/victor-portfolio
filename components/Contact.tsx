@@ -137,7 +137,7 @@ export default function Contact() {
               </a>
 
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/victor-ozoike-65394b390/"
                 target="_blank"
                 rel="noreferrer"
                 className="bg-white dark:bg-gray-800 p-4 rounded-full hover:bg-cyan-500 hover:text-black transition border border-slate-200 dark:border-transparent"

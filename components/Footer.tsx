@@ -20,7 +20,7 @@ const services = [
   "Portfolio websites",
   "Business landing pages",
   "Full-stack web apps",
-  "AI chatbot integration",
+  "Project improvement",
 ];
 
 export default function Footer() {
@@ -38,7 +38,7 @@ export default function Footer() {
 
             <p className="text-slate-600 dark:text-gray-400 mt-4 leading-8 max-w-md">
               Full stack developer creating responsive websites, clean user
-              interfaces, useful web applications, and AI-powered features for
+              interfaces, useful web applications, and clean digital products for
               modern brands and personal projects.
             </p>
 
@@ -53,7 +53,7 @@ export default function Footer() {
                 <FaGithub size={20} />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/victor-ozoike-65394b390/"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Victor LinkedIn"

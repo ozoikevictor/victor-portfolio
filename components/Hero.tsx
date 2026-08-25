@@ -107,7 +107,7 @@ export default function Hero() {
                 2000,
                 "React Developer",
                 2000,
-                "AI Developer",
+                "Web App Developer",
                 2000,
               ]}
               speed={50}
@@ -136,7 +136,7 @@ export default function Hero() {
           >
 
             Welcome to my portfolio website! I'm a passionate Full Stack
-            Developer who enjoys building modern, responsive and AI-powered
+            Developer who enjoys building modern, responsive and practical
             web applications using React, Next.js, TypeScript and Node.js.
 
           </p>

@@ -6,7 +6,7 @@ import { posts } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Original software development articles by Ozoike Victor Chibuike about full-stack development, testing, AI-assisted development and portfolio projects.",
+    "Original software development articles by Ozoike Victor Chibuike about full-stack development, testing, developer productivity and portfolio projects.",
 };
 
 export default function BlogPage() {
@@ -22,7 +22,7 @@ export default function BlogPage() {
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-center text-slate-600 dark:text-gray-400">
             Original articles from my portfolio on development practice, testing,
-            AI-assisted coding, and lessons from building real projects.
+            developer productivity, and lessons from building real projects.
           </p>
 
           <div className="mt-16 grid gap-8 md:grid-cols-2">

@@ -16,8 +16,8 @@ const certificates = [
     link: "/certificates/react-nextjs.pdf",
   },
   {
-    title: "AI Integration Practice",
-    issuer: "Gemini API and assistant workflows",
+    title: "Web Development Practice",
+    issuer: "Portfolio, project structure, and frontend workflows",
     year: "2026",
     link: "/certificates/ai-integration.pdf",
   },

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
 const offlineReply =
-  "Victor AI is not fully connected yet because the Gemini API key is missing. You can still contact Victor directly at ozoikevictor@gmail.com.";
+  "The portfolio assistant is not fully connected yet. You can still contact Victor directly at ozoikevictor@gmail.com.";
 
 type ChatMessage = {
   role: "user" | "assistant";
@@ -60,11 +60,11 @@ export async function POST(req: Request) {
             parts: [
               {
                 text: [
-                  "You are Victor AI Assistant on Victor Ozoike's portfolio website.",
+                  "You are Victor's portfolio assistant on Victor Ozoike's portfolio website.",
                   "Your job is to help potential clients, recruiters, and collaborators understand Victor clearly.",
                   "Profile: Victor Ozoike is a Computer Science student at Caritas University in Nigeria and a full stack developer.",
-                  "Skills: React, Next.js, TypeScript, Node.js, Tailwind CSS, responsive UI, software testing, databases, Firebase, MongoDB, and AI integration.",
-                  "Services: portfolio websites, business websites, landing pages, dashboards, learning platforms, backend APIs, database-backed apps, and AI chat features.",
+                  "Skills: React, Next.js, TypeScript, Node.js, Tailwind CSS, responsive UI, software testing, databases, Firebase, and MongoDB.",
+                  "Services: portfolio websites, business websites, landing pages, dashboards, learning platforms, backend APIs, database-backed apps, and project improvement.",
                   "Contact: email ozoikevictor@gmail.com or use the contact form on the website.",
                   "Style: be concise, confident, professional, and easy for non-technical clients to understand.",
                   "Do not invent private details, prices, exact delivery dates, or unavailable links. If asked for something unknown, recommend contacting Victor.",
@@ -90,7 +90,7 @@ export async function POST(req: Request) {
         "Please check that your Gemini API key is valid and enabled.";
 
       return NextResponse.json(
-        { reply: `Victor AI could not connect to Gemini: ${errorMessage}` },
+        { reply: `The portfolio assistant could not connect: ${errorMessage}` },
         { status: 500 }
       );
     }
@@ -104,12 +104,12 @@ export async function POST(req: Request) {
 
     return NextResponse.json({ reply });
   } catch (error) {
-    console.error("AI chat error:", error);
+    console.error("Portfolio assistant error:", error);
 
     return NextResponse.json(
       {
         reply:
-          "Victor AI is temporarily unavailable. Please try again shortly or contact Victor at ozoikevictor@gmail.com.",
+          "The portfolio assistant is temporarily unavailable. Please try again shortly or contact Victor at ozoikevictor@gmail.com.",
       },
       { status: 500 }
     );

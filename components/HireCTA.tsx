@@ -15,7 +15,7 @@ export default function HireCTA() {
           </p>
 
           <h2 className="text-4xl md:text-5xl font-black mt-4">
-            Need a clean website or AI-powered feature?
+            Need a clean website or useful web feature?
           </h2>
 
           <p className="mt-5 max-w-2xl text-gray-300 leading-8">

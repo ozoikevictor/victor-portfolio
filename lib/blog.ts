@@ -61,32 +61,32 @@ export const posts = [
     ],
   },
   {
-    slug: "ai-assisted-development",
-    category: "AI",
-    title: "Using AI in Software Development Without Losing Your Judgment",
+    slug: "developer-productivity",
+    category: "Productivity",
+    title: "Using Developer Tools Without Losing Your Judgment",
     excerpt:
-      "How developers can use AI for speed while keeping responsibility, review and product sense.",
+      "How developers can use modern tools for speed while keeping responsibility, review and product sense.",
     date: "August 25, 2026",
     readTime: "6 min read",
     references: [
-      { label: "NIST AI Risk Management Framework", href: "https://www.nist.gov/itl/ai-risk-management-framework" },
+      { label: "MDN Web Docs: JavaScript", href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
     ],
     sections: [
       {
-        heading: "AI is strongest when the developer gives direction",
-        body: "AI can help a developer move faster, but speed is only useful when the final work is still correct, readable and responsible. I see AI as an assistant for planning, exploring alternatives, explaining errors, drafting documentation and speeding up repetitive work. I do not see it as a replacement for understanding the project.",
+        heading: "Tools are strongest when the developer gives direction",
+        body: "Modern developer tools can help a developer move faster, but speed is only useful when the final work is still correct, readable and responsible. I see tools as support for planning, exploring alternatives, explaining errors, drafting documentation and speeding up repetitive work. I do not see them as a replacement for understanding the project.",
       },
       {
         heading: "Trust requires review",
-        body: "NIST's AI Risk Management Framework discusses trustworthy AI characteristics such as validity, reliability, safety, security, accountability, transparency and fairness. For developers, the practical lesson is simple: generated work should be reviewed. Code must be read, tested and checked against the actual product goal.",
+        body: "A professional workflow is not only about writing code quickly. It is about checking that the code is readable, maintainable, and connected to the actual product goal. Tool-assisted work should be reviewed carefully, tested, and adjusted to fit the project instead of pasted blindly.",
       },
       {
-        heading: "Use AI for support, not shortcuts around learning",
-        body: "If AI writes something I do not understand, I have not really gained a skill. A better habit is to ask why a solution works, compare it with the existing code and then adjust it myself. That turns AI into a learning partner instead of a black box.",
+        heading: "Use tools for support, not shortcuts around learning",
+        body: "If a tool produces something I do not understand, I have not really gained a skill. A better habit is to ask why a solution works, compare it with the existing code and then adjust it myself. That turns development tools into learning support instead of a black box.",
       },
       {
         heading: "The human part still matters",
-        body: "Software is built for people. AI can suggest code, but the developer still has to care about the user, the deadline, the interface, accessibility, privacy and long-term maintenance. Judgment is the part that keeps the project honest.",
+        body: "Software is built for people. Tools can suggest code, but the developer still has to care about the user, the deadline, the interface, accessibility, privacy and long-term maintenance. Judgment is the part that keeps the project honest.",
       },
     ],
   },

@@ -11,8 +11,8 @@ export default function Projects() {
       category: "Personal Brand Website",
       image: "/images/portfolio.jpg",
       description:
-        "A professional developer portfolio built to present Victor's skills, projects, contact details, and AI assistant in one polished experience.",
-      tech: ["Next.js", "React", "Tailwind CSS", "Gemini AI"],
+        "A professional developer portfolio built to present Victor's skills, projects, contact details, and services in one polished experience.",
+      tech: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
       github: "https://github.com/ozoikevictor",
       demo: "https://github.com/ozoikevictor",
     },

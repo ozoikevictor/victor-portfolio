@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/blog",
     "/blog/full-stack-foundations",
     "/blog/testing-that-protects-users",
-    "/blog/ai-assisted-development",
+    "/blog/developer-productivity",
     "/blog/lessons-from-building-products",
     "/contact",
   ];

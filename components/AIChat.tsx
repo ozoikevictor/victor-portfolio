@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { FaRobot } from "react-icons/fa";
+import { FaUserTie } from "react-icons/fa";
 import { FiMessageCircle, FiSend, FiTrash2, FiX } from "react-icons/fi";
 
 type Message = {
@@ -82,7 +82,7 @@ export default function AIChat() {
         {
           role: "assistant",
           content:
-            "I could not connect to the AI service right now. You can still contact Victor directly at ozoikevictor@gmail.com.",
+            "I could not connect to the assistant service right now. You can still contact Victor directly at ozoikevictor@gmail.com.",
         },
       ]);
     } finally {
@@ -95,7 +95,7 @@ export default function AIChat() {
       {!open && (
         <button
           onClick={() => setOpen(true)}
-          aria-label="Open Victor AI assistant"
+          aria-label="Open Victor portfolio assistant"
           className="fixed bottom-6 right-6 bg-cyan-500 hover:bg-cyan-600 text-white p-4 rounded-full shadow-xl z-50"
         >
           <FiMessageCircle size={28} />
@@ -110,12 +110,12 @@ export default function AIChat() {
           <div className="flex justify-between items-center px-5 py-4 bg-gray-900 border-b border-gray-800">
             <div className="flex gap-3 items-center">
               <div className="relative bg-cyan-500 w-12 h-12 rounded-2xl flex items-center justify-center">
-                <FaRobot className="text-white" />
+                <FaUserTie className="text-white" />
                 <span className="absolute -right-1 -bottom-1 h-4 w-4 rounded-full border-2 border-gray-900 bg-green-400" />
               </div>
 
               <div>
-                <h2 className="text-white font-bold">Victor AI Assistant</h2>
+                <h2 className="text-white font-bold">Victor Portfolio Assistant</h2>
                 <p className="text-green-400 text-xs">
                   Online portfolio guide
                 </p>

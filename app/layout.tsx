@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: "%s | Ozoike Victor Chibuike",
   },
   description:
-    "View the professional portfolio of Ozoike Victor Chibuike, a full stack engineer, software tester, and computer science student building responsive web applications, AI-powered features, and polished user interfaces.",
+    "View the professional portfolio of Ozoike Victor Chibuike, a full stack engineer, software tester, and computer science student building responsive web applications and polished user interfaces.",
   keywords: [
     "Ozoike Victor Chibuike",
     "Victor Ozoike",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Ozoike Victor Chibuike | Full Stack Engineer & Software Tester",
     description:
-      "Explore Victor's portfolio, projects, software testing certificate, CV, and personal AI assistant.",
+      "Explore Victor's portfolio, projects, software testing certificate, CV, and contact information.",
     url: "https://victor-portfolio.vercel.app",
     siteName: "Ozoike Victor Chibuike Portfolio",
     locale: "en_US",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Ozoike Victor Chibuike | Full Stack Engineer & Software Tester",
     description:
-      "Explore Victor's portfolio, projects, software testing certificate, CV, and personal AI assistant.",
+      "Explore Victor's portfolio, projects, software testing certificate, CV, and contact information.",
   },
   robots: {
     index: true,
